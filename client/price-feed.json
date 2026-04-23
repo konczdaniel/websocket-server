@@ -1,0 +1,6 @@
+{ "type": "SUBSCRIBE", 
+    "payload": { 
+        "channel": "PRICE_FEED", 
+        "tickers": ["ARKA", "MNVS"] 
+    } 
+}
